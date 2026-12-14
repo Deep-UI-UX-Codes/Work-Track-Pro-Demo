@@ -1,0 +1,6 @@
+{
+  "name": "WorkTrack Pro",
+  "description": "Responsive employee management, payroll automation, attendance tracking, and work target planner with light and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
